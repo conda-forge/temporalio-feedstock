@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: temporalio
-  version: "1.37.0"
+  version: "1.38.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/temporalio-${{ version }}.tar.gz
-  sha256: e2f0847c97785b605bac439e54d03cb45ca711aba3facf8f06b711dee5026ab9
+  sha256: fc32ccbf5f7df67b451aef1c943f348891bb504c5475994176524f84cd610ff5
 
 build:
   number: 0
