@@ -13,8 +13,7 @@ source:
   sha256: e2f0847c97785b605bac439e54d03cb45ca711aba3facf8f06b711dee5026ab9
 
 build:
-  number: 0
-  skip: win
+  number: 1
   script:
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
     - cd temporalio/bridge
